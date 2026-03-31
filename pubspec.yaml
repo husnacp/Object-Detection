@@ -1,0 +1,24 @@
+name: flutter_object_detection
+description: Blind assistance app with Vision AI and Location
+publish_to: 'none'
+version: 4.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.6
+  flutter_tts: ^4.0.2
+  http: ^1.2.0
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
